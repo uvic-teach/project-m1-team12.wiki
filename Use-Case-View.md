@@ -89,3 +89,7 @@
 | Variations | 4. Admin selects Cancel |
 | Non Functional  | |
 | Issues | Should the admin be able to target specific users? |
+
+## Use Case Diagram: 
+![EasyLife_Use_Case_Diagrams](https://github.com/uvic-teach/project-m1-team12/assets/72957712/3b0e692c-2a50-4bb9-b902-d87fcad9defd)
+
