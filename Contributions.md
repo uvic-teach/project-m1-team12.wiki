@@ -5,5 +5,5 @@
 | Sam Addison |  |
 | Toby Murray |  |
 | Scott Kenning |  |
-| Segal Agarwal |  |
+| Sejal Agarwal |  |
 | Gavin Dean |  |
