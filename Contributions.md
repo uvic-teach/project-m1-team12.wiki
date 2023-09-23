@@ -6,4 +6,4 @@
 | Toby Murray |  |
 | Scott Kenning |  |
 | Sejal Agarwal |  |
-| Gavin Dean |  |
+| Gavin Deane |  |
