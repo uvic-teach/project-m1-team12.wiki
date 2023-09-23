@@ -15,7 +15,7 @@ Wait Staff
 | Description | Resident wants to message another resident |
 | Actors | Resident |
 | Assumptions | Resident knows the first and last name of the Resident they want to message  |
-| Steps | 1. Logs into system <br/> 2. Select the messaging icon <br/> 3. Select resident to message <br/> 4. Type out a message <br/> 5. Send the message  |
+| Steps | 1. Resident logs into system <br/> 2. Resident selects the messaging icon <br/> 3. Resident selects another resident to message <br/> 4. Resident types out a message <br/> 5. Resident sends the message  |
 | Variations | |
 | Non Functional  | Performance Mean: A message sent to another resident, should be sent to the other resident within 1 second |
 | Issues | Should there be other mediums of messages a resident can send to another resident? (ie. images, audio, video, etc.) |
