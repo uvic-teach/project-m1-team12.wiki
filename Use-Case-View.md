@@ -1,11 +1,11 @@
 ## Actors: 
 ### Primary Actors: 
-Resident
-Nurse
+- Resident
+- Nurse
 ### Secondary Actors: 
-Admin
-Cook Staff
-Wait Staff
+- Admin
+- Cook Staff
+- Wait Staff
 ## Textual Use Case Diagrams: 
 
 [Use Case Textual Diagram Link](https://github.com/uvic-teach/project-m1-team12/blob/main/Milestone1/Use%20Case%20Diagrams%20Textual.pdf)
