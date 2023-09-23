@@ -1,4 +1,4 @@
-The contributions made for each of the different Milestones of the project are listed below.
+The contributions made by each of team members for each of the project Milestones are listed below.
 
 ## Milestone 1: 
 | Name | Contributions | 
