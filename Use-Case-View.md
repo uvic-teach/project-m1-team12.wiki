@@ -1,14 +1,8 @@
-## Actors: 
-### Primary Actors: 
-- Resident
-- Nurse
-### Secondary Actors: 
-- Admin
-- Cook Staff
-- Wait Staff
-## Textual Use Case Diagrams: 
+## Actors:
+There are several different actors that participate in the EasyLife system's use cases. These actors have been divided into two categories: primary actors and secondary actors, each playing an important part in how the use cases and system is designed. The primary actors in our system are the residents and the nurses. The secondary actors are the administrators, cook staff, and wait staff.
 
-[Use Case Textual Diagram Link](https://github.com/uvic-teach/project-m1-team12/blob/main/Milestone1/Use%20Case%20Diagrams%20Textual.pdf)
+## Textual Use Case Diagrams: 
+In order to understand what elements are needed to design EasyLife and how the platform will be used, we created several different use cases for the system. A link to our original document describing our textual use cases can be found [here](https://github.com/uvic-teach/project-m1-team12/blob/main/Milestone1/Use%20Case%20Diagrams%20Textual.pdf).
 
 | Use Case | 1. Resident_Messaging |
 | --- | --- |
@@ -90,6 +84,7 @@
 | Non Functional  | |
 | Issues | Should the admin be able to target specific users? |
 
-## Use Case Diagram: 
+## Use Case Diagram:
+The following image illustrates our textual use cases in the form of a diagram and shows how the different actors interact with the EasyLife system.
 ![EasyLife_Use_Case_Diagrams](https://github.com/uvic-teach/project-m1-team12/assets/72957712/3b0e692c-2a50-4bb9-b902-d87fcad9defd)
 
