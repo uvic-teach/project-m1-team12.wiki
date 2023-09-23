@@ -25,7 +25,7 @@ Wait Staff
 | Description | Resident wants to check upcoming events for a specific time period  |
 | Actors | Resident |
 | Assumptions | Resident knows the time period they want to check upcoming events for  |
-| Steps | 1. Resident logs into system <br/> 2. Resident selects Event Calendar <br/> Resident selects time period (day, week, month) to check events for|
+| Steps | 1. Resident logs into system <br/> 2. Resident selects Event Calendar <br/> 3. Resident selects time period (day, week, month) to check events for|
 | Variations | |
 | Non Functional  | |
 | Issues | How can we create a simple and intuitive interface to allow seniors to effectively navigate the upcoming events for a certain time period? |
