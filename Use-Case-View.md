@@ -1,7 +1,7 @@
 ## Actors: 
 ### Primary Actors: 
-- Resident
-- Nurse
+-Resident
+-Nurse
 ### Secondary Actors: 
 - Admin
 - Cook Staff
