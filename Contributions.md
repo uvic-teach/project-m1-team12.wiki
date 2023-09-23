@@ -1,3 +1,5 @@
+The contributions made for each of the different Milestones of the project are listed below.
+
 ## Milestone 1: 
 | Name | Contributions | 
 | --- | --- |
