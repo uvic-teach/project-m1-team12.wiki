@@ -1,3 +1,5 @@
+# EasyLife
+
 EasyLife is an app/website that residents can use for all aspects of their life in the retirement home. The UI is designed to be intentionally simple, with large fonts and simple icons to improve usability for seniors who are visually impaired or simply technologically inept. There are 5 main features:
 
 **Dining Options:** EasyLife allows residents to click a “Dining” option from the main menu and view the 3 meal choices for the day. Clicking any one of these options provides a brief description of the meal, along with any allergens. The resident can then choose which option they would like to eat that evening. On the admin side, staff with the culinary role can modify the menu options up to a week in advance, and view what residents have chosen for the night's meal. The home then has the choice of using the app as an actual ordering system, or to just use the orders as a guide for how much food to cook that night, reducing waste.
