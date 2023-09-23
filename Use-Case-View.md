@@ -30,7 +30,7 @@ Wait Staff
 | Non Functional  | |
 | Issues | How can we create a simple and intuitive interface to allow seniors to effectively navigate the upcoming events for a certain time period? |
 
-| Use Case | 3. Nurse_checks_resident’s_medical_information |
+| Use Case | 3. Nurse_Checks_Resident’s_Medical_Information |
 | --- | --- |
 | Description | Nurse wants to check Resident's medical information  |
 | Actors | Nurse |
