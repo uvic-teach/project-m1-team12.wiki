@@ -8,4 +8,4 @@ The contributions made by each of team members for each of the project Milestone
 | Toby Murray | Identified primary and secondary actors, Created Use Case 9: Administrator Announcement, Created Use Case Diagram, Contributed to system design discussion  |
 | Scott Kenning |  |
 | Sejal Agarwal | Created Use Case 1: Resident_Messaging and Use Case 2: Resident_Check_Event_Schedule, Contributed to the system design discussion, wrote descriptions for each of the wiki pages|
-| Gavin Deane | Created use case 7: Administrator_Add/Remove_Resident, proofread and edited existing use case diagram, proofread and edited textual use cases, proofread system design description, contributed to system design discussion |
+| Gavin Deane | Created use case 7: Administrator_Add/Remove_Resident, edited existing use case diagram, edited textual use cases, proofread system design description, contributed to system design discussion |
