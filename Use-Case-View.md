@@ -38,7 +38,7 @@ In order to understand what elements are needed to design EasyLife and how the p
 | --- | --- |
 | Description | Resident wants to see what the dinner options are and selects the meal they want. |
 | Actors | Resident |
-| Assumptions | |
+| Assumptions | The cook has already added the daily meal plan |
 | Steps | 1. Resident turns on device <br/> 2. Resident clicks daily meal plan <br/> 3. Resident clicks dinner <br/> 3.1 Three options pop up on screen  <br/> 4. Resident clicks the dinner they are interested in <br/> 4.1 A short description of the meal pops <br/> 4.2 Allergy warnings pop up <br/> 5. Resident goes back to the other meals <br/> 6. Resident picks another meal <br/>  7. Resident selects the “I want this” button <br/> 8. Resident picks a time <br/> 9. Resident clicks done|
 | Variations | |
 | Non Functional  | |
