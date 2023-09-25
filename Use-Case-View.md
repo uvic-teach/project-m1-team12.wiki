@@ -24,7 +24,7 @@ In order to understand what elements are needed to design EasyLife and how the p
 | Non Functional  | |
 | Issues | How can we create a simple and intuitive interface to allow seniors to effectively navigate the upcoming events for a certain time period? |
 
-| Use Case | 3. Nurse_Checks_Resident’s_Medical_Information |
+| Use Case | 3. Check_Medical_Information |
 | --- | --- |
 | Description | Nurse wants to check Resident's medical information  |
 | Actors | Nurse |
@@ -34,7 +34,7 @@ In order to understand what elements are needed to design EasyLife and how the p
 | Non Functional  | |
 | Issues | How can we make a simple resident search system to make finding information hassle-free |
 
-| Use Case | 4. Resident_Selects_Dinner_Option |
+| Use Case | 4. Select_Dinner_Option |
 | --- | --- |
 | Description | Resident wants to see what the dinner options are and selects the meal they want. |
 | Actors | Resident |
