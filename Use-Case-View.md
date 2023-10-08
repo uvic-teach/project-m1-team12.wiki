@@ -49,7 +49,7 @@ In order to understand what elements are needed to design EasyLife and how the p
 | Description | Cook wants to add daily meal options |
 | Actors | Cook |
 | Assumptions | Cook knows what meals are being offered and has correct permissions |
-| Steps | 1. Cook logs into system <br/> 2. Cook chooses Menu option on home screen <br/> 3. REPEAT <br/> 3.1 Cook selects day they want to update <br/> 3.2 Cook selects which meal of the day to update <br/> 3.3 Cook adds up to 3 different options for that meal <br/> UNTIL Cook has imputed all menu options. <br/> 4. Cook saves menu <br/> 5.1 cook logs out of system |
+| Steps | 1. Cook logs into system <br/> 2. Cook chooses Menu option on home screen <br/> 3. REPEAT <br/> 3.1 Cook selects day they want to update <br/> 3.2 Cook selects which meal of the day to update <br/> 3.3 Cook adds up to 3 different options for that meal <br/> UNTIL Cook has entered all menu options. <br/> 4. Cook saves menu <br/> 5.1 cook logs out of system |
 | Variations | #3.1: cook adds menu options or cook updates existing options or cook deletes an existing option|
 | Non Functional  | |
 | Issues | How do residents get notified when a menu option is updated? When is the deadline to finalize meal options before the meal is served? |
