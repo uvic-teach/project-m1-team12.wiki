@@ -46,7 +46,7 @@ In order to understand what elements are needed to design EasyLife and how the p
 | Description | Nurse wants to check Resident's medical information  |
 | Actors | Nurse |
 | Assumptions | The nurse has an account with the correct privileges |
-| Steps | 1.  Nurse logs in to their account <br/> 2. Nurse searches for resident <br/> 3. Nurse selects who's medical information they wish to check <br/> 4. Nurse selects dropdown for relevant medical information <br/> 5. Nurse reads relevant medical information |
+| Steps | 1.  Nurse logs in to their account <br/> 2. Nurse searches for resident <br/> 3. Nurse selects who's medical information they wish to check <br/> 4. Nu rse selects dropdown for relevant medical information <br/> 5. Nurse reads relevant medical information |
 | Variations | |
 | Non Functional  | |
 | Issues | How can we make a simple resident search system to make finding information hassle-free |
