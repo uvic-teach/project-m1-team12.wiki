@@ -104,7 +104,7 @@ In order to understand what elements are needed to design EasyLife and how the p
 ## Use Case Diagram:
 The following image illustrates our textual use cases in the form of a diagram and shows how the different actors interact with the EasyLife system.
 
-![EasyLife_Use_Case_Diagrams](https://github.com/uvic-teach/project-m1-team12/assets/72957712/123adb15-7758-4979-9409-934bef6f7f20)
+![EasyLife_Use_Case_Diagrams](Milestone1/EasyLife_Use_Case_Diagrams.png)
 
 # Contributions
 To see team contributions look [here](https://github.com/uvic-teach/project-m1-team12/wiki/Contributions).
