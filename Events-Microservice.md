@@ -6,7 +6,7 @@
 # Events Microservice
 
 
-# Interface Identity
+## Interface Identity
 
 The main interface in the Events Service component of the EasyLife system is the **CalendarEvents** interface. This interface encapsulates all of the resources required for the backend functionality of viewing, adding, removing, and updating calendar and meal events. 
 
@@ -27,10 +27,10 @@ There are 6 different resources that are part of the CalendarEvents interface:
 The following provides more details about each of the resources in the CalendarEvents interface.
 
 
-## getMonthEvents
+### getMonthEvents
 
 
-### Syntax
+#### Syntax
 
 
 ```
@@ -39,7 +39,7 @@ getMonthEvents(month: string): Event[]
 
 
 
-### Semantics
+#### Semantics
 
 The getMonthEvents operation retrieves a list of events for a specified month. 
 
@@ -68,10 +68,10 @@ The getMonthEvents operation retrieves a list of events for a specified month.
 * 400 Bad Request: If the _month _parameter is not a valid month identifier, an error is returned
 
 
-## getWeekEvents
+### getWeekEvents
 
 
-### Syntax
+#### Syntax
 
 
 ```
@@ -80,7 +80,7 @@ getWeekEvents(week: string): Event[]
 
 
 
-### Semantics
+#### Semantics
 
 The getWeekEvents operation retrieves a list of events for a specified week. 
 
@@ -109,10 +109,10 @@ The getWeekEvents operation retrieves a list of events for a specified week.
 * 400 Bad Request: If the _week _parameter is not a valid week identifier, an error is returned
 
 
-## getDayEvents
+### getDayEvents
 
 
-### Syntax
+#### Syntax
 
 
 ```
@@ -121,7 +121,7 @@ getDayEvents(day: string): Event[]
 
 
 
-### Semantics
+#### Semantics
 
 The getDayEvents operation retrieves a list of events for a specified day. 
 
@@ -150,10 +150,10 @@ The getDayEvents operation retrieves a list of events for a specified day.
 * 400 Bad Request: If the _day _parameter is not a valid day identifier, an error is returned
 
 
-## addEvent
+### addEvent
 
 
-### Syntax
+#### Syntax
 
 
 ```
@@ -162,7 +162,7 @@ addEvent(event: Event) : Promise<void>
 
 
 
-### Semantics
+#### Semantics
 
 The addEvent operation adds a new event to the Events Database.
 
@@ -192,10 +192,10 @@ The addEvent operation adds a new event to the Events Database.
 * 500 Internal Server Error: Event could not be added to the database
 
 
-## deleteEvent
+### deleteEvent
 
 
-### Syntax
+#### Syntax
 
 
 ```
@@ -204,7 +204,7 @@ deleteEvent(event: Event) : Promise<void>
 
 
 
-### Semantics
+#### Semantics
 
 The deleteEvent operation deletes an event from the Events Database. 
 
@@ -234,10 +234,10 @@ The deleteEvent operation deletes an event from the Events Database.
 * 500 Internal Server Error: Event could not be deleted from the database
 
 
-## modifyEvent
+### modifyEvent
 
 
-### Syntax
+#### Syntax
 
 
 ```
@@ -246,7 +246,7 @@ modifyEvent(oldEvent: Event, updatedEvent: Event) : Promise<void>
 
 
 
-### Semantics
+#### Semantics
 
 The modifyEvent operation modifies the event details for a specific event.
 
@@ -278,7 +278,7 @@ The modifyEvent operation modifies the event details for a specific event.
 * 500 Internal Server Error: Could not modify the event
 
 
-# Data types and constants
+## Data types and constants
 
 The CalendarEvents interface depends on the Event interface which defines the structure of an Event. The Event interface consists of the following parameters:
 
@@ -304,7 +304,7 @@ Each of the parameters part of the interface have an important role in the event
 * _endDateTime: _This is the date and time the event ends
 * _isMealEvent: _This defines whether or not the event is a meal event
 
-Error handling
+## Error handling
 
 There are two main errors that can be raised from multiple resources on the interface, a 400 Bad Request and a 500 Internal Server Error.
 
@@ -312,26 +312,26 @@ If an incorrect or unrecognized data type is passed through any of the resources
 
 A 500 Internal Server Error occurs when there is some problem in the database when adding, deleting, or modifying an event.
 
-Variability
+## Variability
 
 The Events interface does not introduce a lot of variability in how parameters are configured. The interface’s main purpose is to provide functionality that allows users to view different events in a daily, weekly, and monthly calendar view, as well as add, delete, and modify events.
 
 
-# Quality attribute characteristics
+## Quality attribute characteristics
 
 
-## Performance
+### Performance
 
 The CalendarEvents interface aims to provide fast response times to retrieve, remove, and modify events. In order to have a fast response time, getMonthEvents, getWeekEvents, and getDayEvents return an Event[] within 1 second.
 
 Operations that involve modifications to the Events Database like the addEvent, deleteEvent, and modifyEvent should complete within 3 seconds. 
 
 
-## Availability
+### Availability
 
 Users should have consistent access to the CalendarEvents; therefore, the CalendarEvents should maintain 99% uptime. 
 
-Rationale and design issues
+## Rationale and design issues
 
 The design of the Events interface is guided by common practices and industry standards to make it easy for developers to understand and use. There was also a decision to use a standardized DateTimeFormat for the date and time parameters of an event. This promotes consistency and avoids ambiguity with any date and time representations.
 
@@ -402,11 +402,6 @@ const lunchEvent: Event = {
 
 eventsService.deleteEvent(lunchEvent).then(() => {});
 ```
-
-
-
-### 
-
 
 ### modifyEvent
 
