@@ -16,7 +16,7 @@ For the application sign up, only the administration will be able to create, mod
 
 # Use Case View
 ## Actors:
-There are several different actors that participate in the EasyLife system's use cases. These actors have been divided into two categories: primary actors and secondary actors, each playing an important part in how the use cases and system is designed. The primary actors in our system are the residents and the nurses. The secondary actors are the administrators, cook staff, and wait staff.
+There are several different actors that participate in the EasyLife system's use cases. These actors have been divided into two categories: primary actors and secondary actors, each playing an important part in how the use cases and system is designed. The primary acthttps://github.com/uvic-teach/project-m1-team12/assets/72957712/123adb15-7758-4979-9409-934bef6f7f20ors in our system are the residents and the nurses. The secondary actors are the administrators, cook staff, and wait staff.
 
 ## Textual Use Case Diagrams: 
 In order to understand what elements are needed to design EasyLife and how the platform will be used, we created several different use cases for the system. A link to our original document describing our textual use cases can be found [here](https://github.com/uvic-teach/project-m1-team12/blob/main/Milestone1/Use%20Case%20Diagrams%20Textual.pdf).
@@ -104,7 +104,7 @@ In order to understand what elements are needed to design EasyLife and how the p
 ## Use Case Diagram:
 The following image illustrates our textual use cases in the form of a diagram and shows how the different actors interact with the EasyLife system.
 
-![EasyLife_Use_Case_Diagrams](Milestone1/EasyLife_Use_Case_Diagrams.png)
+![EasyLife_Use_Case_Diagrams](https://github.com/uvic-teach/project-m1-team12/blob/bce76dad58feb240f29d122e6fd1d2d5880987a5/Milestone1/EasyLife_Use_Case_Diagrams.png)
 
 # Contributions
 To see team contributions look [here](https://github.com/uvic-teach/project-m1-team12/wiki/Contributions).
