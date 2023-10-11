@@ -1,1 +1,1 @@
-test
+- [Component Diagram](https://github.com/uvic-teach/project-m1-team12/wiki/Component-Diagram)
