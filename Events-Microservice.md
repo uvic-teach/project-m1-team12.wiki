@@ -65,7 +65,7 @@ The getMonthEvents operation retrieves a list of events for a specified month.
 
 
 
-* 400 Bad Request: If the _month _parameter is not a valid month identifier, an error is returned
+* 400 Bad Request: If the _month_ parameter is not a valid month identifier, an error is returned
 
 
 ### getWeekEvents
@@ -88,7 +88,7 @@ The getWeekEvents operation retrieves a list of events for a specified week.
 
 
 
-* _week _(String): Week in DateTimeFormat
+* _week_(String): Week in DateTimeFormat
 
 **Preconditions:**
 
@@ -100,13 +100,13 @@ The getWeekEvents operation retrieves a list of events for a specified week.
 
 
 
-* Returns an _Event[] _containing events for the specified week
+* Returns an _Event[]_ containing events for the specified week
 
 **Error Handling:**
 
 
 
-* 400 Bad Request: If the _week _parameter is not a valid week identifier, an error is returned
+* 400 Bad Request: If the _week_ parameter is not a valid week identifier, an error is returned
 
 
 ### getDayEvents
@@ -129,25 +129,25 @@ The getDayEvents operation retrieves a list of events for a specified day.
 
 
 
-* _day _(String): day in DateTimeFormat
+* _day_(String): day in DateTimeFormat
 
 **Preconditions:**
 
 
 
-* The _day _parameter must be a valid string that identifies the day
+* The _day_parameter must be a valid string that identifies the day
 
 **Postconditions:**
 
 
 
-* Returns an _Event[] _containing events for the specified day
+* Returns an _Event[]_ containing events for the specified day
 
 **Error Handling:**
 
 
 
-* 400 Bad Request: If the _day _parameter is not a valid day identifier, an error is returned
+* 400 Bad Request: If the _day_ parameter is not a valid day identifier, an error is returned
 
 
 ### addEvent
@@ -170,13 +170,13 @@ The addEvent operation adds a new event to the Events Database.
 
 
 
-* _event _(Event): Event object to be added
+* _event_(Event): Event object to be added
 
 **Preconditions:**
 
 
 
-* The _event _parameter must be a valid Event object
+* The _event_parameter must be a valid Event object
 
 **Postconditions:**
 
@@ -188,7 +188,7 @@ The addEvent operation adds a new event to the Events Database.
 
 
 
-* 400 Bad Request: The _event _parameter is not a valid Event object
+* 400 Bad Request: The _event_ parameter is not a valid Event object
 * 500 Internal Server Error: Event could not be added to the database
 
 
@@ -212,13 +212,13 @@ The deleteEvent operation deletes an event from the Events Database.
 
 
 
-* _event _(Event): Event object to be deleted
+* _event_(Event): Event object to be deleted
 
 **Preconditions:**
 
 
 
-* The _event _parameter must be a valid Event object
+* The _event_parameter must be a valid Event object
 
 **Postconditions:**
 
@@ -230,7 +230,7 @@ The deleteEvent operation deletes an event from the Events Database.
 
 
 
-* 400 Bad Request: The _event _parameter is not a valid Event object
+* 400 Bad Request: The _event_ parameter is not a valid Event object
 * 500 Internal Server Error: Event could not be deleted from the database
 
 
@@ -254,15 +254,15 @@ The modifyEvent operation modifies the event details for a specific event.
 
 
 
-* _oldEvent _(Event): Event object to be updated
-* _updatedEvent _(Event): Event object to replace old event with
+* _oldEvent_(Event): Event object to be updated
+* _updatedEvent_(Event): Event object to replace old event with
 
 **Preconditions:**
 
 
 
-* The _oldEvent _parameter must be a valid Event object
-* The _updatedEvent _parameter must be a valid Event object
+* The _oldEvent_ parameter must be a valid Event object
+* The _updatedEvent_ parameter must be a valid Event object
 
 **Postconditions:**
 
@@ -274,7 +274,7 @@ The modifyEvent operation modifies the event details for a specific event.
 
 
 
-* 400 Bad Request: The _oldEvent _or _updatedEvent _parameter is not a valid Event object
+* 400 Bad Request: The _oldEvent_ or _updatedEvent_ parameter is not a valid Event object
 * 500 Internal Server Error: Could not modify the event
 
 
@@ -299,10 +299,10 @@ Each of the parameters part of the interface have an important role in the event
 
 
 * _eventId_: This is a unique identifier for the event generated from the Events Database
-* _eventName: _This is the name of the event
-* _startDateTime: _This is the date and time the event starts
-* _endDateTime: _This is the date and time the event ends
-* _isMealEvent: _This defines whether or not the event is a meal event
+* _eventName_: This is the name of the event
+* _startDateTime_: This is the date and time the event starts
+* _endDateTime_: This is the date and time the event ends
+* _isMealEvent_: This defines whether or not the event is a meal event
 
 ## Error handling
 
