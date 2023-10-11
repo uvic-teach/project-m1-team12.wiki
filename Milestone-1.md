@@ -1,6 +1,3 @@
-- [System Discription](https://github.com/uvic-teach/project-m1-team12/wiki/System-Description)
-- [Use Case View](https://github.com/uvic-teach/project-m1-team12/wiki/Use-Case-View)
-
 # System Description for Easy Life
 
 EasyLife is an app/website that residents can use for all aspects of their life in the retirement home. The UI is designed to be intentionally simple, with large fonts and simple icons to improve usability for seniors who are visually impaired or simply technologically inept. There are 5 main features:
