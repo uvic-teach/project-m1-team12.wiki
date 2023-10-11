@@ -1,1 +1,0 @@
-component diagram here
