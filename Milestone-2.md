@@ -1,4 +1,4 @@
-# System Description (updated)
+# System Description
 
 EasyLife is an app/website that residents can use for all aspects of their life in the retirement home. The UI is designed to be intentionally simple, with large fonts and simple icons to improve usability for seniors who are visually impaired or simply technologically inept. There are 5 main features:
 
@@ -14,7 +14,7 @@ Notifications: The app will also have a notifications feature. The administratio
 
 For the application sign up, only the administration will be able to create, modify or delete accounts. There will be no public facing registration form. All accounts must be created through the admin panel, including staff accounts. From there the admin can set either roles to admin or resident, change names and passwords, etc. For other users to join the app, they will be given a username and password from the admin team to login. The idea is for the front desk of the home to have admin, and for residents to be able to come to the front desk for help when they need it.
 
-# Use Case Diagrams Textual Updated (THIS IS OLD, NEED TO CHANGE!!!!)
+# Use Case Diagrams Textual (THIS IS OLD, NEED TO CHANGE!!!!)
 | Use Case | 1. Resident_Messaging |
 | --- | --- |
 | Description | Resident wants to message another resident |
@@ -95,6 +95,9 @@ For the application sign up, only the administration will be able to create, mod
 | Non Functional  | |
 | Issues | Should the admin be able to target specific users? |
 
-Resident Use Case Diagram Update
+# Resident Use Case Diagram
 <img width="784" alt="Screenshot 2023-10-11 at 3 01 51 PM" src="https://github.com/uvic-teach/project-m1-team12/assets/72957712/5521bb1e-2949-41bf-a5eb-4ea83f7f723d">
 d
+
+# Component Connector Diagram
+<img width="660" alt="Screenshot 2023-10-11 at 3 03 06 PM" src="https://github.com/uvic-teach/project-m1-team12/assets/72957712/b3811234-a104-42be-b73c-1baa3ceaf81c">
