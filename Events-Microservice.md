@@ -47,7 +47,7 @@ The getMonthEvents operation retrieves a list of events for a specified month.
 
 
 
-* _month _(String): Month in DateTimeFormat
+* _month_(String): Month in DateTimeFormat
 
 **Preconditions:**
 
