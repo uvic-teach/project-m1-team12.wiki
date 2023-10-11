@@ -97,7 +97,6 @@ For the application sign up, only the administration will be able to create, mod
 
 # Resident Use Case Diagram
 <img width="784" alt="Screenshot 2023-10-11 at 3 01 51 PM" src="https://github.com/uvic-teach/project-m1-team12/assets/72957712/5521bb1e-2949-41bf-a5eb-4ea83f7f723d">
-d
 
 # Component Connector Diagram
 Here is an overview of the microservices part of the EasyLife system. To see details about the following microservices, follow the link:
