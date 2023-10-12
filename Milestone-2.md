@@ -100,7 +100,7 @@ For the application sign up, only the administration will be able to create, mod
 
 # Component Connector Diagram
 Here is an overview of the microservices part of the EasyLife system. To see details about the following microservices, follow the link:
-- Events Microservice
+- [Events Microservice] (https://github.com/uvic-teach/project-m1-team12/wiki/Events-Microservice#component-diagram)
 - Messaging Microservice
 - Resident Management Microservice 
 <img width="660" alt="Screenshot 2023-10-11 at 3 03 06 PM" src="https://github.com/uvic-teach/project-m1-team12/assets/72957712/b3811234-a104-42be-b73c-1baa3ceaf81c">
