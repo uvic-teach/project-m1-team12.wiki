@@ -428,7 +428,7 @@ eventsService.modifyEvent(oldLunchEvent, newLunchEvent).then(() => {});
 ```
 # Sequence Diagrams
 
-These are the sequence diagrams that describe two of the [use cases]([Resident_Check_Event_Schedule](https://github.com/uvic-teach/project-m1-team12/wiki/Events-Microservice/_edit)) that are implemented with the events microservice.
+These are the sequence diagrams that describe two of the use cases that are implemented with the events microservice.
 
 ## Sequence Diagram: Resident_Check_Event_Schedule
 
