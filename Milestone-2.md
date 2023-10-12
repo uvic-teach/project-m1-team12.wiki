@@ -18,7 +18,7 @@ For the application sign up, only the administration will be able to create, mod
 | Use Case | 1. Resident_Messaging |
 | --- | --- |
 | Description | Resident wants to message another resident |
-| Actors | Resident |
+| Actors | Resident, Messaging Database |
 | Assumptions | Resident knows the first and last name of the Resident they want to message  |
 | Steps | 1. Resident logs into system <br/> 2. Resident selects the messaging icon <br/> 3. Resident selects another resident to message <br/> 4. Resident types out a message <br/> 5. Resident sends the message  |
 | Variations | |
@@ -28,54 +28,24 @@ For the application sign up, only the administration will be able to create, mod
 | Use Case | 2. Resident_Check_Event_Schedule |
 | --- | --- |
 | Description | Resident wants to check upcoming events for a specific time period  |
-| Actors | Resident |
+| Actors | Resident, Events Database |
 | Assumptions | Resident knows the time period they want to check upcoming events for  |
 | Steps | 1. Resident logs into system <br/> 2. Resident selects Event Calendar <br/> 3. Resident selects time period (day, week, month) to check events for|
 | Variations | |
 | Non Functional  | |
 | Issues | How can we create a simple and intuitive interface to allow seniors to effectively navigate the upcoming events for a certain time period? |
 
-| Use Case | 3. Check_Medical_Information |
+| Use Case | 3. Add_Meals |
 | --- | --- |
-| Description | Nurse wants to check Resident's medical information  |
-| Actors | Nurse |
-| Assumptions | The nurse has an account with the correct privileges |
-| Steps | 1.  Nurse logs in to their account <br/> 2. Nurse searches for resident <br/> 3. Nurse selects who's medical information they wish to check <br/> 4. Nurse selects dropdown for relevant medical information <br/> 5. Nurse reads relevant medical information |
-| Variations | |
-| Non Functional  | |
-| Issues | How can we make a simple resident search system to make finding information hassle-free |
-
-| Use Case | 4. Select_Dinner_Option |
-| --- | --- |
-| Description | Resident wants to see what the dinner options are and selects the meal they want. |
-| Actors | Resident |
-| Assumptions | The cook has already added the daily meal plan |
-| Steps | 1. Resident turns on device <br/> 2. Resident clicks daily meal plan <br/> 3. Resident clicks dinner <br/> 3.1 Three options pop up on screen  <br/> 4. Resident clicks the dinner they are interested in <br/> 4.1 A short description of the meal pops <br/> 4.2 Allergy warnings pop up <br/> 5. Resident goes back to the other meals <br/> 6. Resident picks another meal <br/>  7. Resident selects the “I want this” button <br/> 8. Resident picks a time <br/> 9. Resident clicks done|
-| Variations | |
-| Non Functional  | |
-| Issues | How can we make a simple but intuitive back button for the residents to see if they don't want a specific meal? |
-
-| Use Case | 5. Add_Meals |
-| --- | --- |
-| Description | Cook wants to add daily meal options |
-| Actors | Cook |
-| Assumptions | Cook knows what meals are being offered and has correct permissions |
-| Steps | 1. Cook logs into system <br/> 2. Cook chooses Menu option on home screen <br/> 3. REPEAT <br/> 3.1 Cook selects day they want to update <br/> 3.2 Cook selects which meal of the day to update <br/> 3.3 Cook adds up to 3 different options for that meal <br/> UNTIL Cook has entered all menu options. <br/> 4. Cook saves menu <br/> 5.1 cook logs out of system |
-| Variations | #3.1: cook adds menu options or cook updates existing options or cook deletes an existing option|
+| Description | Admin wants to add meal events |
+| Actors | Admin, Events Database |
+| Assumptions | Admin knows what meals are being offered and has correct permissions |
+| Steps | 1. Admin logs into system <br/> 2. Admin chooses Menu option on home screen <br/> 3. REPEAT <br/> 3.1 Admin selects day they want to update <br/> 3.2 Admin selects which meal of the day to update <br/> 3.3 Admin adds up to 3 different options for that meal <br/> UNTIL Admin has entered all menu options. <br/> 4. Admin saves menu <br/> 5.1 Admin logs out of system |
+| Variations | #3.1: Admin adds menu options or cook updates existing options or cook deletes an existing option|
 | Non Functional  | |
 | Issues | How do residents get notified when a menu option is updated? When is the deadline to finalize meal options before the meal is served? |
 
-| Use Case | 6. Update_Schedule |
-| --- | --- |
-| Description | Admin wants to update schedule |
-| Actors | Admin  |
-| Assumptions | Admin has the correct and updated schedule for the upcoming events |
-| Steps | 1. Admin logs on to system <br/> 2. Admin selects calendar button on home screen <br/> 3. Admin Chooses to add events to calendar <br/> 4. Admin Selects which day they want to update <br/> 5. Admin add events to that calendar day <br/>  6. Admin Saves the Changes <br/> 7. Admin Logs out of the system |
-| Variations | #5: Admin can add event or Admin can update an existing event or Admin deletes existing event |
-| Non Functional  |  |
-| Issues | How do the residents get notified of an event being changed? How late can an event get updated before it is scheduled to occur? |
-
-| Use Case | 7. Administrator_Add/Remove_Resident |
+| Use Case | 4. Administrator_Add/Remove_Resident |
 | --- | --- |
 | Description | The administrator wants to add a resident to the system |
 | Actors | Admin |
@@ -85,7 +55,7 @@ For the application sign up, only the administration will be able to create, mod
 | Non Functional  | |
 | Issues | What information should an admin have to enter to register a resident? |
 
-| Use Case | 8. Administrator_Announcement |
+| Use Case | 5. Administrator_Announcement |
 | --- | --- |
 | Description | Administrator wants to send an announcement/notification to all residents |
 | Actors | Admin, Resident |
