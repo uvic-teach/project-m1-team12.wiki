@@ -439,9 +439,9 @@ These are the sequence diagrams that describe two of the use cases that are impl
 This sequence diagram depicts the process of a resident checking the event schedule for a specific time period.
 
 1. **Initiation:** The resident begins the sequence by signaling the frontend application to check the event schedule by navigating to the calendar from the main menu.
-2. **Select Event Calendar View: **The resident selects to view the events in a day, week, or month.
-3. **Fetching Events: **Based on the choice the resident made, the frontend application communicates with the Events Service to retrieve the events for the selected period.
-4. **Display results: **Once the Events service has returned the events for the time period chosen, the frontend application displays the events to the resident.
+2. **Select Event Calendar View:** The resident selects to view the events in a day, week, or month.
+3. **Fetching Events:** Based on the choice the resident made, the frontend application communicates with the Events Service to retrieve the events for the selected period.
+4. **Display results:** Once the Events service has returned the events for the time period chosen, the frontend application displays the events to the resident.
 
 Steps 3 and 4 are in an assert fragment which illustrates that an error will be thrown if there were any issues with making the request for the events list or retrieving it from the Events Database.
 
@@ -453,9 +453,9 @@ Steps 3 and 4 are in an assert fragment which illustrates that an error will be 
 
 This sequence diagram illustrates the sequence of actions a cook follows to add a meal event to the events database.
 
-1. **Initiation: **This sequence begins by the cook viewing the meal calendar on the frontend application by navigating to the calendar from the main menu and selecting meals. 
+1. **Initiation:** This sequence begins by the cook viewing the meal calendar on the frontend application by navigating to the calendar from the main menu and selecting meals. 
 2. **Event Details Entry:** The cook provides details of the meal event, which includes the meal description and the date and time the meal is served. This information is relayed to the frontend application.
-3. **Adding the Event: **The frontend application sends the event details to the Events Service as an Event object to be added as a new meal event to the Events Database.
+3. **Adding the Event:** The frontend application sends the event details to the Events Service as an Event object to be added as a new meal event to the Events Database.
 4. **Confirmation:** Once the meal event is added to the system, the Events Service sends a confirmation message to the frontend application, and informs the cook that the meal has been added.
 
 # Deployment Diagram
