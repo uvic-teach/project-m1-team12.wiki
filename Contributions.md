@@ -9,3 +9,13 @@ The contributions made by each of team members for each of the project Milestone
 | Scott Kenning | Created feature list and system description, contributed to system design |
 | Sejal Agarwal | Created Use Case 1: Resident_Messaging and Use Case 2: Resident_Check_Event_Schedule, Contributed to the system design discussion, wrote descriptions for each of the wiki pages|
 | Gavin Deane | Created use case 7: Administrator_Add/Remove_Resident, edited existing use case diagram, edited textual use cases, proofread system design description, contributed to system design discussion |
+
+## Milestone 2: 
+| Name | Contributions | 
+| --- | --- |
+|Jayna Bettesworth |  |
+| Sam Addison |  |
+| Toby Murray |  |
+| Scott Kenning |  |
+| Sejal Agarwal | Co-created component diagram, 2 sequence diagrams, deployment diagram, textual interface for Events microservice, coded deployment skeleton for Events microservice stubs |
+| Gavin Deane | Co-created component diagram, 2 sequence diagrams, deployment diagram, textual interface for Events microservice, updated use cases related to Events microservice |
