@@ -17,5 +17,5 @@ The contributions made by each of team members for each of the project Milestone
 | Sam Addison |  |
 | Toby Murray |  |
 | Scott Kenning |  |
-| Sejal Agarwal | Co-created component diagram, 2 sequence diagrams, deployment diagram, textual interface for Events microservice, coded deployment skeleton for Events microservice stubs |
-| Gavin Deane | Co-created component diagram, 2 sequence diagrams, deployment diagram, textual interface for Events microservice, updated use cases related to Events microservice |
+| Sejal Agarwal | Co-created component diagram, two sequence diagrams, deployment diagram, textual interface for Events microservice, coded deployment skeleton for Events microservice stubs |
+| Gavin Deane | Co-created component diagram, two sequence diagrams, deployment diagram, textual interface for Events microservice, updated use cases related to Events microservice |
