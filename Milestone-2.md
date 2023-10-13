@@ -14,7 +14,7 @@ EasyLife is an app/website that residents can use for all aspects of their life 
 
 For the application sign up, only the administration will be able to create, modify or delete accounts. There will be no public facing registration form. All accounts must be created through the admin panel, including staff accounts. From there the admin can set either roles to admin or resident, change names and passwords, etc. For other users to join the app, they will be given a username and password from the admin team to login. The idea is for the front desk of the home to have admin, and for residents to be able to come to the front desk for help when they need it.
 
-# Use Case Diagrams Textual: 
+# Use Case Diagrams Textual 
 
 <table>
   <tr>
