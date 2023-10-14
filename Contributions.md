@@ -14,7 +14,7 @@ The contributions made by each of team members for each of the project Milestone
 | Name | Contributions | 
 | --- | --- |
 |Jayna Bettesworth | Co-created component diagram, deployment diagram, textual interface for the Resident Management microservice and coded resident management microservice deployment stub. |
-| Sam Addison |  |
+| Sam Addison | Co-Created Resident Management Diagrams (Deployment, component, and the 2 sequence diagrams). Wrote Textual Interface for resident management. Uploaded Resident management Files and diagrams to the GitHub wiki. |
 | Toby Murray | Updated Use Case Diagram, updated Textual description, created Component and Connector diagram, created Messaging Microservice sequence diagrams, component diagram, deployment diagram. |
 | Scott Kenning |  |
 | Sejal Agarwal | Co-created component diagram, two sequence diagrams, deployment diagram, textual interface for Events microservice, coded deployment skeleton for Events microservice stubs |
