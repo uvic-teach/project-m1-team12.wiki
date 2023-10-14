@@ -13,7 +13,7 @@ The contributions made by each of team members for each of the project Milestone
 ## Milestone 2: 
 | Name | Contributions | 
 | --- | --- |
-|Jayna Bettesworth |  |
+|Jayna Bettesworth | Co-created component diagram, deployment diagram, textual interface for the Resident Management microservice and coded resident management microservice deployment stub. |
 | Sam Addison |  |
 | Toby Murray | Updated Use Case Diagram, updated Textual description, created Component and Connector diagram, created Messaging Microservice sequence diagrams, component diagram, deployment diagram. |
 | Scott Kenning |  |
