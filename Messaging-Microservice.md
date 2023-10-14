@@ -306,9 +306,9 @@ These are the sequence diagrams that describe two of the use cases that are impl
 
 This sequence diagram depicts the process of a resident messaging another resident.
 
-Initiation: Both residents subscribe to a channel that will facilitate communication.
-Message publishing: Resident A writes a message and publishes it to the open channel.
-Receive message: Resident B checks the history of the channel to gather the message that was sent.
+1. Initiation: Both residents subscribe to a channel that will facilitate communication.
+2. Message publishing: Resident A writes a message and publishes it to the open channel.
+3. Receive message: Resident B checks the history of the channel to gather the message that was sent.
 
 ## Sequence Diagram: Administator_Announcement
 
@@ -318,11 +318,11 @@ Receive message: Resident B checks the history of the channel to gather the mess
 
 This sequence diagram depicts the process of an administrator broadcasting an announcement a resident.
 
-Initiation: The administrator subscribes to the broadcast channel, which is asserted as it is a required step in the process.
-Announcement publishing: The administrator writes an announcement and publishes it to the channel.
-Resident Subscription: All residents must subscribe to the broadcast channel.
-Receive message: Residents checks the history of the channel to gather the announcement that was sent.
-Broadcasts: Administrators can continue to publish announcements and have residents receive them.
+1. Initiation: The administrator subscribes to the broadcast channel, which is asserted as it is a required step in the process.
+2. Announcement publishing: The administrator writes an announcement and publishes it to the channel.
+3. Resident Subscription: All residents must subscribe to the broadcast channel.
+4. Receive message: Residents checks the history of the channel to gather the announcement that was sent.
+5. Broadcasts: Administrators can continue to publish announcements and have residents receive them.
 
 # Deployment Diagram
 
