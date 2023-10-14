@@ -293,3 +293,30 @@ const residentID = getResidentID(“John Doe”, 33)Let removedID = deleteReside
 let newAdmin = addAdmin(“Mary Sue”, “password123”, “Director”)
 ```
 
+# Sequence Diagrams  
+The following 2 diagrams are the sequence diagrams for the Resident Management Microservice
+
+## Sequence Diagram: Create_Resident
+![createResidentSequenceDiagram](https://github.com/uvic-teach/project-m1-team12/assets/31667119/6b98c91e-0276-4c74-aaac-78032b4f7cc0)
+
+### Description:
+This Sequence diagram shows how an admin would add another Resident to the Resident Management System.  
+
+1. Login: The Admin must first log in to the system to ensure they have valid privileges.
+2. Create New Resident: The Admin will then navigate to the Create New Resident button.
+3. Add Resident Info: The Admin will enter the resident's details such as name, room number, etc.
+4. Submit Resident: The Admin will submit the resident's information to be validated by the database.
+
+## Sequence Diagram: delete_Resident
+![deleteResidentSequenceDiagram](https://github.com/uvic-teach/project-m1-team12/assets/31667119/4209719c-559e-4393-8032-58be7420a0b9)
+
+
+### Description:
+This Sequence diagram shows how an admin would delete a Resident from the Resident Management System.
+
+1. Login: The Admin must first log in to the system to ensure they have valid privileges.
+2. Select Resident: Admin Selects the resident they want to delete.
+3. Delete Resident: Admin Deletes the resident and they are removed from the resident database.
+
+# Deployment Diagram
+![ResidentManagementDeploymentDiagram](https://github.com/uvic-teach/project-m1-team12/assets/31667119/56dcfb31-57d9-48ab-93dd-79ff6d5d70a3)
