@@ -299,7 +299,8 @@ These are the sequence diagrams that describe two of the use cases that are impl
 
 ## Sequence Diagram: Message_Resident
 
-![image](https://github.com/uvic-teach/project-m1-team12/assets/63079400/206df0fb-8c8b-47ef-98d3-462515045d1f)
+![image](https://github.com/uvic-teach/project-m1-team12/assets/63079400/42419b9f-afd4-4aed-8ed1-4c6c81f38e3c)
+
 
 **Description:**
 
