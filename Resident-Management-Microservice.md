@@ -81,7 +81,8 @@ getResident retrieves residentID
 
 **Error Handling:**
 
-- 400 Bad Request: If the name and room number do not match an existing resident.
+- 400 Bad Request: If the name and room number do not match an existing resident.  
+- 500 Internal Server Error: Could not fetch ID from the database.
 
 
 ## deleteResident
@@ -113,6 +114,7 @@ deleteResident removes the resident from the database
 **Error Handling:**
 
 - 400 Bad Request: if residentID does not exist
+- 500 Internal Server Error: Could not delete resident from the database.
 
 
 ## addAdmin
@@ -174,6 +176,7 @@ The getAdminID will return the adminID with the matching name and role
 **Error Handling:**
 
 - 400 Bad Request: If the name and role do not match an admin in the database.
+- 500 Internal Server Error: Could not fetch ID from thedatabase.
 
 
 ## deleteAdmin
