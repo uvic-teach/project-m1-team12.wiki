@@ -292,3 +292,33 @@ const newLunchEvent: Event = {
 eventsService.modifyEvent(oldLunchEvent, newLunchEvent).then(() => {});
 
 ```
+
+# Sequence Diagrams
+
+These are the sequence diagrams that describe two of the use cases that are implemented with the events microservice.
+
+## Sequence Diagram: Message_Resident
+
+![image](https://github.com/uvic-teach/project-m1-team12/assets/63079400/206df0fb-8c8b-47ef-98d3-462515045d1f)
+
+**Description:**
+
+This sequence diagram depicts the process of a resident messaging another resident.
+
+
+
+## Sequence Diagram: Administator_Announcement
+
+![image](https://github.com/uvic-teach/project-m1-team12/assets/63079400/c6937e4c-aee8-4e5c-902c-b8f19d9455ec)
+
+**Description:**
+
+This sequence diagram depicts the process of an administrator broadcasting an announcement a resident.
+
+
+# Deployment Diagram
+
+![image](https://github.com/uvic-teach/project-m1-team12/assets/63079400/f4a79bb3-cd84-4305-b7a9-8410d3b57470)
+
+
+
