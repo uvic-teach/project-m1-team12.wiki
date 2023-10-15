@@ -327,6 +327,6 @@ This sequence diagram depicts the process of an administrator broadcasting an an
 # Deployment Diagram
 
 ![image](https://github.com/uvic-teach/project-m1-team12/assets/63079400/f4a79bb3-cd84-4305-b7a9-8410d3b57470)
-
+Our microservice is being hosted using fly.io and is available to see [here](https://messaging-microservice.fly.io). In order to host our microservice, we set up a docker container to run the service in. We then published this docker container in a public repo so that fly.io was able to host it. The front end is hosted on Vercel, and is used by all of the microservices.
 
 
