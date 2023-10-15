@@ -459,5 +459,8 @@ This sequence diagram illustrates the sequence of actions a cook follows to add 
 4. **Confirmation:** Once the meal event is added to the system, the Events Service sends a confirmation message to the frontend application, and informs the cook that the meal has been added.
 
 # Deployment Diagram
+Below is an image of the Events Microservice deployment diagram. As described in more [here](https://github.com/uvic-teach/project-m1-team12/wiki/Milestone-2#deployment-description), the EasyLife frontend can be viewed on the browser. Everything related to events is encapsulated within the Events Microservice which is using an express server within a docker container. This allows for scalability, portability, and efficient resource utilization. Docker allows us to package our application and its dependencies, providing consistency across various environments. It also helps in deploying and managing the microservice in any environment. Express simplifies the process of creating robust and performant web services, making it an ideal choice for our events microservice.
+
 <img width="283" alt="Screenshot 2023-10-11 at 3 25 57 PM" src="https://github.com/uvic-teach/project-m1-team12/assets/72957712/e7e24f6a-4063-46ac-a19e-f231f76132a2">
+All three microservices are express servers which are being run inside of docker containers. The docker containers are hosted using [fly.io](https://fly.io/). The hosted instances of the microservers can be found here for [events](https://events-microservice.fly.dev/), [login](https://login-microservice.fly.dev/) and [messaging](https://messaging-microservice.fly.dev/).
 
