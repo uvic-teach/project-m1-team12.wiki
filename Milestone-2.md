@@ -520,5 +520,8 @@ Use Case
 Here is an overview of the microservices part of the EasyLife system. To see details about the following microservices, follow the link:
 - [Events Microservice](https://github.com/uvic-teach/project-m1-team12/wiki/Events-Microservice#component-diagram)
 - [Messaging Microservice](https://github.com/uvic-teach/project-m1-team12/wiki/Messaging-Microservice#component-diagram)
-- [Resident Management Microservice](https://github.com/uvic-teach/project-m1-team12/wiki/Resident-Management-Microservice)
+- Resident Management Microservice 
 <img width="660" alt="Screenshot 2023-10-11 at 3 03 06 PM" src="https://github.com/uvic-teach/project-m1-team12/assets/72957712/b3811234-a104-42be-b73c-1baa3ceaf81c">
+
+# Deployment Description
+Our main website is a [NextJS](https://nextjs.org) website which is being hosted on [Vercel](https://vercel.com) at [easylife-seng350.vercel.app](https://easylife-seng350.vercel.app). All three microservices are express servers which are being run inside of docker containers. The docker containers are hosted using [fly.io](https://fly.io). The hosted instances of the microservers can be found here for [events](https://events-microservice.fly.dev), [login](https://login-microservice.fly.dev) and [messaging](https://messaging-microservice.fly.dev).
