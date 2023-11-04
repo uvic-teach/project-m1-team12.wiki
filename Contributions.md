@@ -19,3 +19,13 @@ The contributions made by each of team members for each of the project Milestone
 | Scott Kenning |  |
 | Sejal Agarwal | Co-created component diagram, two sequence diagrams, deployment diagram, textual interface for Events microservice, coded deployment skeleton for Events microservice stubs |
 | Gavin Deane | Co-created component diagram, two sequence diagrams, deployment diagram, textual interface for Events microservice, updated use cases related to Events microservice |
+
+## Milestone 3: 
+| Name | Contributions | 
+| --- | --- |
+|Jayna Bettesworth ||
+| Sam Addison |  |
+| Toby Murray | Created Messaging Microservice Activity and State Diagrams and descriptions, wrote Messaging Microservice Design Pattern and availability tactic documentation, wrote correct input format checking code, created wiki pages for milestone 3|
+| Scott Kenning |  |
+| Sejal Agarwal |  |
+| Gavin Deane | |
