@@ -1,5 +1,3 @@
-# Incremental Construction
-
 To break up the development of EasyLife, milestones 3 and 4 have been assigned goals for what should be made during the two sprints. To meet these development goals, each microservice is implementing one use case per microservice.
 ## Milestone 3
 ### Messaging Microservice
