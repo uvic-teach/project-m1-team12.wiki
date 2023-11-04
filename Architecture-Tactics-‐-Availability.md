@@ -58,11 +58,11 @@ Are certain failures introduced with the technologies?
 
 ## Selected Tactics
 
-### Messaging Microservice
+### Messaging Microservice - Retry
 
 To ensure that the messaging service remains available, it implements the Retry tactic to recover from any faults that arise. Specifically it uses the Preparation and Repair group to introduce redundancy. Since the channel and database are the source of truth, all clients assume that any failure in retrieving messages is transient, and will retry its fetch history operation to try and get the correct data. This polls until data is received, or a defined timeout period is reached, at which point the client will stop attempting to fetch the data and provide an error to the user to contact an administrator.
 
-### Resident Management Microservice
+### Resident Management Microservice - Exception Handling
 
 In the resident management microservice we have chosen to use exception handling. We will keep our microservice available by ensuring all exceptions are handled and they don't interrupt the availability of our service if one does occur. 
 
