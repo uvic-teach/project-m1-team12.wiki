@@ -60,12 +60,25 @@ Are certain failures introduced with the technologies?
 
 ### Messaging Microservice
 
+To ensure that the messaging service remains available, it implements the Retry tactic to recover from any faults that arise. Specifically it uses the Preparation and Repair group to introduce redundancy. Since the channel and database are the source of truth, all clients assume that any failure in retrieving messages is transient, and will retry its fetch history operation to try and get the correct data. This polls until data is received, or a defined timeout period is reached, at which point the client will stop attempting to fetch the data and provide an error to the user to contact an administrator.
+
 ### Resident Management Microservice
 
 In the resident management microservice we have chosen to use exception handling. We will keep our microservice available by ensuring all exceptions are handled and they don't interrupt the availability of our service if one does occur. 
 
 ## Design Manifestation
 
+### Messaging Microservice
+
+In implementing the Retry tactic, if there is an error fetching data from the channel, the client will enter a polling state. If no data is received after the set amount of retries, the client produces an error message to contact an administrator, as there is evidence of an issue with the channel or message database.
 
 ## Test Plans
 
+### Messaging Microservice
+
+To test that the retry mechanism works, the following test plan has been devised:
+| Test Scenario| Procedure | 
+| --- | --- |
+|Regular Operation | The client attempts to fetch the message history from the channel and receives the data |
+|Retry Succeeds| The client attempts to fetch the message history from the channel and fails to receive the data. After a number of retries below the timeout threshold, the client successfully fetches the data from the channel. |
+|Retry Fails | The client attempts to fetch the message history from the channel and fails to receive the data. After the maximum number of retries have occurred, the client stops requesting data and outputs an error message. |
