@@ -1,0 +1,12 @@
+# Messaging Microservice
+## Observer Pattern
+The messaging microservice uses the observer design pattern to handle messaging between residents. It allows residents to get quick updates on messages which facilitates easy communication and a simple user experience, while handling all the business logic on the back end of the service.
+### Pattern Description
+The observer design pattern is used to allow clients to connect to a server, subscribing to a channel, and both push and pull messages and notifications from the server. Multiple clients can connect to a channel, and will receive notifications about new content in the channel.
+The reason for using this pattern is it decouples the one-to-many dependency found in many client server architectures, instead allowing for event based handling of notifications. This decoupling allows the clients not to be solely reliant on the server.
+
+The observer pattern uses two objects, the Subject and the Observer. When a subject has any change in state, all observers that are registered to it are notified and can asynchronously update. This is useful for a messaging service as it reduces the amount of polling that needs to happen to receive notifications. Instead, clients observe the channel that is hosted on the server, and when a new message is published, all of the observers receive the notification and can update their channel data.
+### Ably
+To facilitate the implementation of the observer pattern, the messaging microservice leverages the Ably infrastructure which allows for realtime chat and notifications. Using the Ably websocket connections, channel subscription, message publishing, and client presence are easily accessible to the backend and provide the synchronisation between residents.
+
+Based on the Ably docs (https://ably.com/docs), the observer pattern has been implemented to allow residents to view who is available to chat with, fetch any existing history, and publish messages to each other. In our implementation, each client has a unique id that allows them to connect to a channel, which is the Subject in the pattern nomenclature. This allows for them to publish messages under that id, and any other registered ids get notified of the change in the channel (acting as the Observers in the pattern). 
