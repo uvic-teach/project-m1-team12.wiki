@@ -2,7 +2,7 @@
 
 Allocation of Responsibility
 * Which units need to be available? (highly?)
-* * The resident management microservice (specifically the database and logging in)
+ * The resident management microservice (specifically the database and logging in)
 Who detects/repairs/prevents failures
 Each microservice has its own error handling to detect and notify developers of failures
 Developers are responsible for repairing reported failures
