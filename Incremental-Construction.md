@@ -3,12 +3,12 @@ To break up the development of EasyLife, milestones 3 and 4 have been assigned g
 ### Messaging Microservice
 For Milestone 3, the goal for the messaging microservice is to implement the Resident Message use case. The scope for this is to have a resident be able to select another resident, and send/receive messages to/from that other resident. This will be done using the observer pattern.
 
-#### Development Results after Milestone 3:
-
 ### Resident Management Microservice
-Our goals for Milestone 3 for the resident management microservice was to implement the create user use case. This involves being able to log into the system and being able to register a new resident. Once this use case is completed all users will be able to log in and admin users will be able to create a new user if that user doesn't already exist. This action will be completed using the factory design pattern
-Events Microservice
-The use case that is being implemented for the Events Microservice for Milestone 3 is the ability for administrators to add a calendar or meal event. Once this is fully implemented, administrators will be able to create an event by setting a name, start date and time, end date and time, and specifying whether or not this is a meal event using a form. Once they submit this form, the event will be added to the Events database. This implementation will be using the 
+Our goals for Milestone 3 for the resident management microservice was to implement the create user use case. This involves being able to log into the system and being able to register a new resident. Once this use case is completed all users will be able to log in and admin users will be able to create a new user if that user doesn't already exist. This action will be completed using the factory design pattern.
+
+### Events Microservice
+The use case that was expected to be implemented for the Events Microservice for Milestone 3 was the ability for administrators to add a calendar or meal event. Once fully implemented, administrators will be able to create an event by setting a name, start date and time, end date and time, and specifying whether or not this is a meal event using a form. Once they submit this form, the event will be added to the Events database. This implementation will be using the promise design pattern to coordinate asynchronous operations with the database.
+
 ## Milestone 4
 ### Messaging Microservice
 For Milestone 4, the goal for the messaging microservice is to implement the Administrator Broadcast use case.
@@ -20,3 +20,8 @@ For Milestone 4 our goal is to implement the delete user use case using the fact
 
 #### Adjustments after milestone 3: 
 
+### Events Microservice
+For Milestone 4, the goal was to implement the check event schedule use case using the promise design pattern.
+
+#### Adjustments after milestone 3:
+In milestone 3, the goal was achieved to allow users to add calendar events. Therefore, milestone 4 has no changes necessary, and will consist of implementing the use case allowing residents to check the events schedule.
