@@ -55,6 +55,7 @@ What choices did we make in terms of technology?
 #### Events Microservice
 * Using Supabase for the database
 * Fly.io for hosting
+
 Are certain failures introduced with the technologies?
 * Ably advertises 99.999% availability so this does not introduce failures, as Fly.io only offers 99.9% availability. This could introduce failures if the hosting service goes down. 
 * MongoDB Altal offers a uptime SLA of 99.995% across all cloud providers
