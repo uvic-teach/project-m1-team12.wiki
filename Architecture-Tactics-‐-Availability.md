@@ -52,9 +52,13 @@ What choices did we make in terms of technology?
 #### Resident Management Microservice
 * Use MongoDB Atlas for the database
 * Fly.io for hosting
+#### Events Microservice
+* Using Supabase for the database
+* Fly.io for hosting
 Are certain failures introduced with the technologies?
 * Ably advertises 99.999% availability so this does not introduce failures, as Fly.io only offers 99.9% availability. This could introduce failures if the hosting service goes down. 
 * MongoDB Altal offers a uptime SLA of 99.995% across all cloud providers
+* Supabase advertises a 99.97% uptime. If this fails, it could deny access to the events microservice's features.
 
 ## Selected Tactics
 
