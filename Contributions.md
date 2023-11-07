@@ -16,7 +16,7 @@ The contributions made by each of team members for each of the project Milestone
 |Jayna Bettesworth | Co-created component diagram, deployment diagram, textual interface for the Resident Management microservice and coded resident management microservice deployment stub. |
 | Sam Addison | Co-Created Resident Management Diagrams (Deployment, component, and the 2 sequence diagrams). Wrote Textual Interface for resident management. |
 | Toby Murray | Updated Use Case Diagram, updated Textual description, created Component and Connector diagram, created Messaging Microservice sequence diagrams, component diagram, deployment diagram. |
-| Scott Kenning |  |
+| Scott Kenning | Created and hosted main website, began coding messaging microservice, textual interface for messaging microservice |
 | Sejal Agarwal | Co-created component diagram, two sequence diagrams, deployment diagram, textual interface for Events microservice, coded deployment skeleton for Events microservice stubs |
 | Gavin Deane | Co-created component diagram, two sequence diagrams, deployment diagram, textual interface for Events microservice, updated use cases related to Events microservice |
 
@@ -26,6 +26,6 @@ The contributions made by each of team members for each of the project Milestone
 |Jayna Bettesworth ||
 | Sam Addison |  |
 | Toby Murray | Created Messaging Microservice Activity and State Diagrams and descriptions, wrote Messaging Microservice Design Pattern and availability tactic documentation, wrote correct input format checking code, created wiki pages for milestone 3|
-| Scott Kenning |  |
+| Scott Kenning | Set up messaging microservice database, integrated ably with microservice, implemented messaging functionality and UI, performed code and document reviews |
 | Sejal Agarwal | Set up database for Events Microservice, wrote code for adding/querying/updating/deleting events from the database, wrote textual description for Events Microservice Acitivity Diagram, co-wrote Events Microservice Design Pattern and availability tactic documentation|
 | Gavin Deane | Wrote code for "Add Event" form, created Events Microservice Activity and State Diagrams, wrote description for State Diagram, co-wrote Events Microservice Design Pattern and availability tactic documentation|
