@@ -27,5 +27,5 @@ The contributions made by each of team members for each of the project Milestone
 | Sam Addison |  |
 | Toby Murray | Created Messaging Microservice Activity and State Diagrams and descriptions, wrote Messaging Microservice Design Pattern and availability tactic documentation, wrote correct input format checking code, created wiki pages for milestone 3|
 | Scott Kenning |  |
-| Sejal Agarwal |  |
-| Gavin Deane | |
+| Sejal Agarwal | Set up database for Events Microservice, wrote code for adding/querying/updating/deleting events from the database, wrote textual description for Events Microservice Acitivity Diagram, co-wrote Events Microservice Design Pattern and availability tactic documentation|
+| Gavin Deane | Wrote code for "Add Event" form, created Events Microservice Activity and State Diagrams, wrote description for State Diagram, co-wrote Events Microservice Design Pattern and availability tactic documentation|
