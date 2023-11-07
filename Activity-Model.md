@@ -13,3 +13,13 @@ At this point, there is an implicit fork and the control token is available at b
 * A message is written and posted to the channel
 Here, a merge occurs that handles the flows from later processes. There is a decision that polls for new messages, and when one is received it delivers a notification to the other actors in the activity. Based on these notifications, the main loop of the activity repeats.
 Once no further messages are sent, the activity ends.
+
+# Events Microservice
+
+## Adding Events Activity Diagram
+
+![image](https://github.com/uvic-teach/project-m1-team12/blob/98ca433a311f2534b287d71222c74c2b76019114/Milestone3/ActivityDiagrams/ActivityDiagramEventsMicroservice.png)
+
+
+### Adding Events Textual Description
+
