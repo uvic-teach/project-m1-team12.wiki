@@ -71,11 +71,101 @@ To ensure that the messaging service remains available, it implements the Retry 
 
 In the resident management microservice we have chosen to use exception handling. We will keep our microservice available by ensuring all exceptions are handled and they don't interrupt the availability of our service if one does occur. 
 
+### Events Microservice - Sanity Checking
+
+The availability tactic that we have selected to use for the Events Microservice is Sanity Checking. This tactic ensures that event-related data being processed or stored is logical and expected data, resulting in that data later being logical and available when it is needed. 
+
+The reason we decided to select sanity checking as our availability tactic is because it helps to ensure integrity in the data that is passed throughout the application. This prevents invalid data from being saved to the database or being used in computations. Furthermore, preventing invalid data from being processed also saves resources as data that does not pass the sanity check is not being employed. Lastly, sanity checking is a quick to implement early method to catch errors before they propagate into confusing bugs.
+
 ## Design Manifestation
 
 ### Messaging Microservice
 
 In implementing the Retry tactic, if there is an error fetching data from the channel, the client will enter a polling state. If no data is received after the set amount of retries, the client produces an error message to contact an administrator, as there is evidence of an issue with the channel or message database.
+
+### Events Microservice 
+
+The Sanity Checking tactic is employed in our Events Microservice code in three significant ways: 
+
+
+
+* All form fields are filled upon submission
+* The event start date and time must be after the current date and time
+* The event start date and time must be before the event end date and time
+
+Firstly, when adding an event, our form ensures that all of the form fields have been filled out before submitting. The following code snippet demonstrates how we have ensured that all form fields are filled out before submission.
+
+
+```
+let missingFields = [];
+
+if (!eventName) missingFields.push("event name");
+if (!startDateTime) missingFields.push("start date & time");
+if (!endDateTime) missingFields.push("end date & time");
+
+if (missingFields.length) {
+   setErrorMessage(`Please fill the following fields: ${missingFields.join(", ")}.`);
+   return;
+}
+```
+
+
+![image](https://github.com/uvic-teach/project-m1-team12/assets/90437591/42bce895-b28a-4ace-8435-9dae2422dc29)
+
+_Figure 1: Error message when all fields are missing_
+
+Figures 1 and 2 demonstrate what the user sees when they try to submit an uncompleted form.
+
+
+
+![image](https://github.com/uvic-teach/project-m1-team12/assets/90437591/92f48c09-9198-4688-93ce-076e4b7eafa7)
+
+
+_Figure 2: Error message when only Start Date & time field is missing_
+
+
+
+In addition to sanity checking that all form fields exist before submitting, we have also implemented a check to make sure that the start date is before the end date before submitting an event. The following code block illustrates how this check is being performed in our Events Microservice code.
+
+
+```
+// Check if start date is after the end date
+if (new Date(formattedStartDateTime) > new Date(formattedEndDateTime)) {
+    setErrorMessage('Start date must be before end date');
+    return;
+}
+```
+
+
+The following image depicts the error message that is shown when the start date is after the end date selected.
+
+
+
+![image](https://github.com/uvic-teach/project-m1-team12/assets/90437591/40580cb5-eb14-4d39-842f-819b9a9ef214)
+
+
+_Figure 3: Error message when Start Date & Time is before End Date & Time_
+
+Furthermore, a sanity check is also in place to make sure the start date and time is before the current date and time before submitting an event. The following code block illustrates how this check is performed.
+
+
+```
+// Check if start date is before the current date
+if (new Date(formattedStartDateTime) < new Date()) {
+    setErrorMessage('Start date & time must be after the current date & time');
+    return;
+}
+```
+
+
+Depicted in figure 4 is the form after a user clicks submit with the start date before the current date & time.
+
+
+
+![image](https://github.com/uvic-teach/project-m1-team12/assets/90437591/928e38e1-cd1e-4860-ae70-b4992daeb860)
+
+
+_Figure 4: Error message when Start Date & Time is before the current Date & Time_
 
 ## Test Plans
 
@@ -87,3 +177,156 @@ To test that the retry mechanism works, the following test plan has been devised
 |Regular Operation | The client attempts to fetch the message history from the channel and receives the data |
 |Retry Succeeds| The client attempts to fetch the message history from the channel and fails to receive the data. After a number of retries below the timeout threshold, the client successfully fetches the data from the channel. |
 |Retry Fails | The client attempts to fetch the message history from the channel and fails to receive the data. After the maximum number of retries have occurred, the client stops requesting data and outputs an error message. |
+
+### Events Microservice
+
+In order to test whether or not this quality attribute objective has been met, we created a list of all of the possible cases the form should not be submitted. Then we manually tested each of the scenarios below to make sure that the response to the incorrect behavior was as expected.
+
+
+<table>
+  <tr>
+   <td><strong>Test Case Number</strong>
+   </td>
+   <td><strong>Incorrect Behavior</strong>
+<p>
+<em>Empty:</em> Not yet been filled/selected
+<p>
+<em>Filled:</em> Name or Date & Time details filled
+   </td>
+   <td><strong>Response to Incorrect Behavior</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>1
+   </td>
+   <td>Event Name: <em>Empty</em>
+<p>
+Start Date & Time: <em>Empty</em>
+<p>
+End Date & Time: <em>Empty</em>
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+ \
+“Please fill the following fields: event name, start date & time, end date & time.”
+   </td>
+  </tr>
+  <tr>
+   <td>2
+   </td>
+   <td>Event Name: <em>Filled</em>
+<p>
+Start Date & Time: <em>Empty</em>
+<p>
+End Date & Time: <em>Empty</em>
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+"Please fill the following fields: start date & time, end date & time.”
+   </td>
+  </tr>
+  <tr>
+   <td>3
+   </td>
+   <td>Event Name: <em>Empty</em>
+<p>
+Start Date & Time: <em>Filled</em>
+<p>
+End Date & Time: <em>Empty</em>
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+“Please fill the following fields: event name, end date & time.”
+   </td>
+  </tr>
+  <tr>
+   <td>4
+   </td>
+   <td>Event Name: <em>Empty</em>
+<p>
+Start Date & Time: <em>Empty</em>
+<p>
+End Date & Time: <em>Filled</em>
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+“Please fill the following fields: event name, start date & time.”
+   </td>
+  </tr>
+  <tr>
+   <td>5
+   </td>
+   <td>Event Name: <em>Filled</em>
+<p>
+Start Date & Time: <em>Filled</em>
+<p>
+End Date & Time: <em>Empty</em>
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+“Please fill the following fields: end date & time.”
+   </td>
+  </tr>
+  <tr>
+   <td>6
+   </td>
+   <td>Event Name: <em>Filled</em>
+<p>
+Start Date & Time: <em>Empty</em>
+<p>
+End Date & Time: <em>Filled</em>
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+“Please fill the following fields: start date & time.”
+   </td>
+  </tr>
+  <tr>
+   <td>7
+   </td>
+   <td>Event Name: <em>Empty</em>
+<p>
+Start Date & Time: <em>Filled</em>
+<p>
+End Date & Time: <em>Filled</em>
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+“Please fill the following fields: event name.”
+   </td>
+  </tr>
+  <tr>
+   <td>8
+   </td>
+   <td>Event Name: <em>Filled</em>
+<p>
+Start Date & Time: <em>Filled</em>
+<p>
+End Date & Time: <em>Filled</em>
+   </td>
+   <td>User is prompted with no error message.
+   </td>
+  </tr>
+  <tr>
+   <td>9
+   </td>
+   <td>Start Date & Time is after the End Date & Time
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+“Start date & time must be before end date & time”
+   </td>
+  </tr>
+  <tr>
+   <td>10
+   </td>
+   <td>Start Date & Time is before the current date & time
+   </td>
+   <td>User is prompted with the following error message: 
+<p>
+“Start date & time must be after the current date & time.”
+   </td>
+  </tr>
+</table>
+
+
