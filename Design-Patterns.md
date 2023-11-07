@@ -11,6 +11,7 @@ To facilitate the implementation of the observer pattern, the messaging microser
 
 Based on the Ably docs (https://ably.com/docs), the observer pattern has been implemented to allow residents to view who is available to chat with, fetch any existing history, and publish messages to each other. In our implementation, each client has a unique id that allows them to connect to a channel, which is the Subject in the pattern nomenclature. This allows for them to publish messages under that id, and any other registered ids get notified of the change in the channel (acting as the Observers in the pattern). 
 
+# Events Microservice
 ## Promise Pattern
 
 The software design pattern that is used by the events microservice is the promise design pattern. This pattern allows us to use asynchronous programming to manage and handle asynchronous operations with the Events Database.
