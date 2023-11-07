@@ -10,3 +10,103 @@ The observer pattern uses two objects, the Subject and the Observer. When a subj
 To facilitate the implementation of the observer pattern, the messaging microservice leverages the Ably infrastructure which allows for realtime chat and notifications. Using the Ably websocket connections, channel subscription, message publishing, and client presence are easily accessible to the backend and provide the synchronisation between residents.
 
 Based on the Ably docs (https://ably.com/docs), the observer pattern has been implemented to allow residents to view who is available to chat with, fetch any existing history, and publish messages to each other. In our implementation, each client has a unique id that allows them to connect to a channel, which is the Subject in the pattern nomenclature. This allows for them to publish messages under that id, and any other registered ids get notified of the change in the channel (acting as the Observers in the pattern). 
+
+## Promise Pattern
+
+The software design pattern that is used by the events microservice is the promise design pattern. This pattern allows us to use asynchronous programming to manage and handle asynchronous operations with the Events Database.
+
+
+### Pattern Description
+
+The promise design pattern is a fundamental concept in asynchronous programming that provides an organized and efficient way to manage asynchronous operations during software development. This concept is particularly prevalent in JavaScript and TypeScript, but it is also used by other programming languages and libraries.  Promises help simplify asynchronous code, improve code readability, and enhance error handling. 
+
+There are two key concepts in Promise Patterns which are State Management and Chaining.
+
+
+#### State Management
+
+Promises have been designed to represent values that are not immediately available to a service or application. They have three primary states: pending, fulfilled, and rejected. These states help with managing the flow of asynchronous operations.
+
+
+
+* Pending: When an asynchronous operation has been initiated, its initial state is set as this. Its outcome is unknown at this point.
+* Fulfilled: This state represents when the operation has successfully completed and the value is available.
+* Rejected: If the operation encounters an error or is unsuccessful, it is set to this state and provides an error reason.
+
+
+#### Chaining
+
+A special quality about promises is that they are chainable. This allows developers to define a sequence of actions that should occur once the asynchronous operation has been completed. Not only does this help make the code more readable, but it also reduces or removes the need for nested callbacks.
+
+
+#### Advantages of Promise Design Pattern
+
+There are several different benefits to using the Promise design pattern which also contribute to its popularity and adoption in modern software development.
+
+**Improved Readability**
+
+As mentioned earlier, promises make it really easy to read and maintain code as it provides a structured way of handling successful and unsuccessful asynchronous calls.
+
+**Error Handling**
+
+This pattern provides a standard and consistent way of handling errors which makes it easier to propagate and catch errors during asynchronous operations. Error handling is an integral and critical part of this pattern.
+
+**Predictable Flow**
+
+When writing code with promises, they enforce a predictable flow which allows developers to easily reason and order the execution of code. This predictability is essential for maintaining code quality.
+
+
+### Pattern Implementation in Events Microservice
+
+In the backend code for the events microservice, the ‘Promise’ design pattern is used extensively with the asynchronous database operations.
+
+The function return types for deleteEvent, getDayEvents, getMonthEvents, getWeekEvents, and modifyEvent are all ‘Promise’. This means that all of these functions return a promise that will eventually be resolved or rejected rather than immediately returning a result. An example can be seen in the following code block.
+
+
+<table>
+  <tr>
+  </tr>
+</table>
+
+
+
+```
+export async function addEvent(eventData: AddEventsInterface): Promise<void> {
+    try {
+        const { data, error } = await supabase
+            .from('Events')
+            .insert([eventData]);
+        if (error) {
+            console.error('Error inserting event:', error);
+        } else {
+            console.log('Event inserted successfully:', data);
+        }
+    } catch (error: any) {
+        console.error('Error:', error);
+    }
+}
+```
+
+
+Within this code, the ‘await’ keyword is used before ‘supabase’ database operations. This results in the function execution being paused until the Promise resolves or is rejected with an error, in which case the try-catch block catches the error.
+
+In addition, some of the testing code for working with the database uses chaining promises. This can be seen in the following code block, where the async function addSampleEvents first gets called and waits for promise resolution/rejection, then some more testing code gets called.
+
+
+<table>
+  <tr>
+   <td><code>// Add async to the function to use await \
+addSampleEvents().then(async (): Promise&lt;void> => { \
+    // Replace with the actual day for which you want to retrieve events</code>
+<p>
+<code>    ...</code>
+<p>
+<code>}</code>
+   </td>
+  </tr>
+  <tr>
+   <td>
+   </td>
+  </tr>
+</table>
+
