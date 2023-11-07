@@ -7,7 +7,7 @@
 
 ### Resident Messaging Textual Description
 
-For Resident messaging, the activity diagram has three swimlanes, one for each actor in the activity. The token starts with Resident 1, who creates a channel with Resident two. This flow then passes the token to the channel which is created, and then splits the token with a fork, allowing both residents to connect to the newly created channel. Once it has acknowledgement that both residents are connected, a join occurs, generating a new outgoing token to facilitate messaging on that channel.
+For Resident messaging, the activity diagram has three swim lanes, one for each actor in the activity. The token starts with Resident 1, who creates a channel with Resident two. This flow then passes the token to the channel which is created, and then splits the token with a fork, allowing both residents to connect to the newly created channel. Once it has acknowledgement that both residents are connected, a join occurs, generating a new outgoing token to facilitate messaging on that channel.
 At this point, there is an implicit fork and the control token is available at both edges based on the situation. Here we consider each path:
 * No messages are sent, resulting in the end of the activity
 * A message is written and posted to the channel
@@ -22,4 +22,10 @@ Once no further messages are sent, the activity ends.
 
 
 ### Adding Events Textual Description
+The use case for adding an event to the events database can be represented as an activity diagram as shown above with three swim lanes. The three swim lanes represent the actions performed by the User, Front-end and Events Service. 
 
+The activity diagram begins in the User swim lane. The User starts by selecting the Calendar option from the home screen of the application. After the user selects the Calendar option, the front-end to displays the calendar page which has a button called "Add Event". At this point the user can either click on the "Back" button to go back to the Calendar page, or they can click on this button to add an Event. If they click the "Back" button, the User will terminate its action of adding a new event to the calendar. 
+
+If the user clicks on the "Add Event" button, they choose to add a new event. Upon this action, the front-end displays a form for the user to fill out. After filling out the form and clicking submit, the front-end application checks to make sure that all of the fields of the from have been filled out correctly. If all or some of the form fields are invalid, the user is shown an error message indicating what form fields they need to fix. If all the form fields are valid, the front-end posts the event details filled out as an object to the Events Service. 
+
+Next, the Events Service invokes the addEvent procedure, in order to insert the evnt into the database. If the event is successfully added to the database, a success is logged otherwise an error is logged. The result of this operation is displayed to the user on the front-end, and they are shown the "Add Event" form again. The user can choose to add another event, or go click the "Back" button to the Calendar page.
