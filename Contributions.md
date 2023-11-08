@@ -23,7 +23,7 @@ The contributions made by each of team members for each of the project Milestone
 ## Milestone 3: 
 | Name | Contributions | 
 | --- | --- |
-|Jayna Bettesworth ||
+|Jayna Bettesworth | Set up database for the resident management microservice. Wrote code for user creation and log out APIs to connect to the database as well as frontend implementation to connect to the APIs. Helped write availability tactic documentation |
 | Sam Addison |  |
 | Toby Murray | Created Messaging Microservice Activity and State Diagrams and descriptions, wrote Messaging Microservice Design Pattern and availability tactic documentation, wrote correct input format checking code, created wiki pages for milestone 3|
 | Scott Kenning | Set up messaging microservice database, integrated ably with microservice, implemented messaging functionality and UI, performed code and document reviews |
