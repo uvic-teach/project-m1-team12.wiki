@@ -3,6 +3,9 @@ To break up the development of EasyLife, milestones 3 and 4 have been assigned g
 ### Messaging Microservice
 For Milestone 3, the goal for the messaging microservice is to implement the Resident Message use case. The scope for this is to have a resident be able to select another resident, and send/receive messages to/from that other resident. This will be done using the observer pattern.
 
+#### Achieved during Milestone 3:
+During Milestone 3, the Resident Message use case was largley implemented as users can send and receive messages, however, the chats do not update in real time. The scope for live messaging is being pushed to milestone 4.
+
 ### Resident Management Microservice
 Our goals for Milestone 3 for the resident management microservice was to implement the create user use case. This involves being able to log into the system and being able to register a new resident. Once this use case is completed all users will be able to log in and admin users will be able to create a new user if that user doesn't already exist. This action will be completed using the factory design pattern.
 
@@ -11,9 +14,10 @@ The use case that was expected to be implemented for the Events Microservice for
 
 ## Milestone 4
 ### Messaging Microservice
-For Milestone 4, the goal for the messaging microservice is to implement the Administrator Broadcast use case.
+For Milestone 4, the goal for the messaging microservice is to implement the Administrator Broadcast use case, and implement Ably as a service.
 
 #### Adjustments after Milestone 3:
+After Milestone 3, the scope of Milestone 4 was increased to include the ability have chats occur in real time, which will be facilitated by the existing goal of using Ably.
 
 ### Resident Management Microservice
 For Milestone 4 our goal is to implement the delete user use case using the factory design pattern. 
