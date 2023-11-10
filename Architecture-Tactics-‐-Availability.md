@@ -82,7 +82,7 @@ The reason we decided to select sanity checking as our availability tactic is be
 
 ### Messaging Microservice
 
-In implementing the Retry tactic, if there is an error fetching data from the channel, the client will enter a polling state. If no data is received after the set amount of retries, the client produces an error message to contact an administrator, as there is evidence of an issue with the channel or message database. Currently the code retries 3 times before failing, with a 1 second delay between each try. This does mean that if the third try is the successful one the user will have a wait time upwards of 2 seconds, however this tradeoff is done to improve consistency of the application. The retry function is defined below, and all functions making async requests make use of it.
+In implementing the Retry tactic, if there is an error fetching data from the channel, the client will enter a polling state. If no data is received after the set amount of retries, the client produces an error message to contact an administrator, as there is evidence of an issue with the channel or message database. Currently the code retries 3 times before failing, with a 1 second delay between each try. This does mean that if the third try is the successful one the user will have a wait time upwards of 2 seconds, however this tradeoff is done to improve consistency of the application. The retry function is defined below, and all functions making async requests make use of it. There is further room for data validation in the try block, we could await the data, perform validation checks, and then throw an error unless the data is valid.
 
 ```
 async function retry(fn: Function, retries = 3, delay = 1000) {
