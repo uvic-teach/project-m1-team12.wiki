@@ -112,7 +112,6 @@ addSampleEvents().then(async (): Promise&lt;void> => { \
 </table>
 
 # Resident Management 
-## Design Pattern
 
 Resident Management Design Pattern
 
