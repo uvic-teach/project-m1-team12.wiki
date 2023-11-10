@@ -82,7 +82,22 @@ The reason we decided to select sanity checking as our availability tactic is be
 
 ### Messaging Microservice
 
-In implementing the Retry tactic, if there is an error fetching data from the channel, the client will enter a polling state. If no data is received after the set amount of retries, the client produces an error message to contact an administrator, as there is evidence of an issue with the channel or message database.
+In implementing the Retry tactic, if there is an error fetching data from the channel, the client will enter a polling state. If no data is received after the set amount of retries, the client produces an error message to contact an administrator, as there is evidence of an issue with the channel or message database. Currently the code retries 3 times before failing, with a 1 second delay between each try. This does mean that if the third try is the successful one the user will have a wait time upwards of 2 seconds, however this tradeoff is done to improve consistency of the application. The retry function is defined below, and all functions making async requests make use of it.
+
+```
+async function retry(fn: Function, retries = 3, delay = 1000) {
+    for (let i = 0; i < retries; i++) {
+        try {
+            return await fn();
+        } catch (error) {
+            if (i === retries - 1) throw error;
+            await new Promise(resolve => setTimeout(resolve, delay));
+        }
+    }
+}
+```
+
+
 
 ### Resident Management Microservice
 In the implementation of the exception handling availability tactic, if there is an error fetching user info from the database, the exception is handles, and a error message is sent to the client. All exceptions are handled gracefully inside of a try and catch block, so if any step of the process produces an error, the correct response is shown, and the microservice remains available
