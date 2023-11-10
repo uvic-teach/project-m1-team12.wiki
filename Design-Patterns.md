@@ -111,3 +111,23 @@ addSampleEvents().then(async (): Promise&lt;void> => { \
   </tr>
 </table>
 
+# Resident Management 
+## Design Pattern
+
+Resident Management Design Pattern
+
+Factory Pattern
+===============
+
+The resident management microservice uses the factory pattern as our design pattern to allow us to build a consistent and robust user class that we can alter through the use of subclasses. This will allow for a simple implementation of any new user types while maintaining conformity between all user types.
+
+### Pattern Description
+
+The factory pattern is a class-construction based design pattern that allows a developer to easily maintain and update how a class gets constructed without having to redesign the structure of the system. The design pattern promotes robustness and consistency. With the factory method, all applicable class constructors will be called from one factory class which returns an object commonly referred to as a "product". The product can then be used for its intended purpose.
+
+The main objects within the factory design pattern are the creator class, which acts as the factory, the product interface which will output the products for us. With this method, we are able to easily add a new class type to produce by linking it to our creator class. With this, we only need to modify one section of our code instead of structurally refactoring everything. This is useful for our resident management service because it will allow us to add new user types with minimal effort. Since staff is a broad class, we can narrow this down by giving specific roles through this creator class to promote better accessibility and security.
+
+### Use of this design pattern in our microservice
+
+In our microservice we created a user creator that we are using to employ our factory pattern. Currently, we only have a need to create one user type, however, in later versions of our system, we will need to allow multiple user types such as resident, admin, cooks, and nurses to be part of our user class creator. As such, using the factory pattern to maintain a proper class creator will allow us to easily append multiple user types further down the road.
+
