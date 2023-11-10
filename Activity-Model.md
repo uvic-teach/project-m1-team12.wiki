@@ -29,3 +29,11 @@ The activity diagram begins in the User swim lane. The user starts by selecting 
 If the user clicks on the "Add Event" button, they choose to add a new event. Upon this action, the front-end displays a form for the user to fill out. After filling out the form and clicking submit, the front-end application checks to make sure that all of the form fields have been filled out correctly. If all or some of the form fields are invalid, the user is shown an error message indicating what form fields they need to fix. If all the form fields are valid, the front-end posts the event details filled out as an object to the Events Service. 
 
 Next, the Events Service invokes the addEvent procedure, in order to insert the event into the database. If the event is successfully added to the database a success is logged, otherwise an error is logged. The result of this operation is displayed to the user on the front-end, and then they are shown the "Add Event" form again. The user can choose to add another event, or go click the "Back" button to the Calendar page.
+
+# Resident Management
+
+## Register Resident Activity Diagram
+
+![ResidentRegisterActivityDiagram](https://github.com/uvic-teach/project-m1-team12/assets/31667119/aa16277a-a5ef-4f83-b0ca-f9188459d0ed)
+
+To be Continued...
