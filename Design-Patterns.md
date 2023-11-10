@@ -113,9 +113,7 @@ addSampleEvents().then(async (): Promise&lt;void> => { \
 
 # Resident Management 
 
-Resident Management Design Pattern
-
-Factory Pattern
+## Factory Pattern
 ===============
 
 The resident management microservice uses the factory pattern as our design pattern to allow us to build a consistent and robust user class that we can alter through the use of subclasses. This will allow for a simple implementation of any new user types while maintaining conformity between all user types.
