@@ -17,3 +17,8 @@ For Resident messaging, the state diagram operates starting under the assumption
 ### Adding Events Textual Description
 
 For adding events, the state diagram describes the states the user interacts with and the transitions between them. The initial state represents the main page for the EasyLife application. When the user clicks on the calendar button, it brings up the calendar view, which has a button to add events. Clicking the button to add events brings the user to an adding event form. From this form, if the user clicks submit and all required fields have been filled without errors, the event gets added to the database and the form page to add events is reloaded. When the user wants to add no more events, they navigate back to the calendar view by clicking the back button.
+
+# Resident Management Microservice
+
+## Register Resident
+![StateMachineResidentManagement](https://github.com/uvic-teach/project-m1-team12/assets/31667119/4025404e-43b5-486a-8c3d-1ecd317f08dd)
