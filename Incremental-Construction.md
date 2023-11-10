@@ -28,7 +28,7 @@ For Milestone 4 our goal is to implement the delete user use case using the fact
 #### Adjustments after milestone 3: 
 
 ### Events Microservice
-For Milestone 4, the goal was to implement the check event schedule use case using the promise design pattern.
+For Milestone 4, the goal is to implement the check event schedule use case using the promise design pattern.
 
 #### Adjustments after milestone 3:
 In milestone 3, the goal was achieved to allow users to add calendar events. Therefore, milestone 4 has no changes necessary, and will consist of implementing the use case allowing residents to check the events schedule.
