@@ -69,7 +69,8 @@ To ensure that the messaging service remains available, it implements the Retry 
 
 ### Resident Management Microservice - Exception Handling
 
-In the resident management microservice we have chosen to use exception handling. We will keep our microservice available by ensuring all exceptions are handled and they don't interrupt the availability of our service if one does occur. 
+In the resident management microservice we have chosen to use exception handling. We will keep our microservice available by ensuring all exceptions are handled and they don't interrupt the availability of our service if one does occur.  
+In all of our API calls we handle potential exceptions through try/catch blocks. This stops potential exceptions from happening and causing harm to the availability of our system. If an error occurs that could cause an exception in a call to our microservice, it will get caught and handled, and dealt with accordingly as well as letting users know what happened at a high level to cause the error. 
 
 ### Events Microservice - Sanity Checking
 
@@ -82,6 +83,9 @@ The reason we decided to select sanity checking as our availability tactic is be
 ### Messaging Microservice
 
 In implementing the Retry tactic, if there is an error fetching data from the channel, the client will enter a polling state. If no data is received after the set amount of retries, the client produces an error message to contact an administrator, as there is evidence of an issue with the channel or message database.
+
+### Resident Management Microservice
+In the implementation of the exception handling availability tactic, if there is an error fetching user info from the database, the exception is handles, and a error message is sent to the client. All exceptions are handled gracefully inside of a try and catch block, so if any step of the process produces an error, the correct response is shown, and the microservice remains available
 
 ### Events Microservice 
 
@@ -177,6 +181,22 @@ To test that the retry mechanism works, the following test plan has been devised
 |Regular Operation | The client attempts to fetch the message history from the channel and receives the data |
 |Retry Succeeds| The client attempts to fetch the message history from the channel and fails to receive the data. After a number of retries below the timeout threshold, the client successfully fetches the data from the channel. |
 |Retry Fails | The client attempts to fetch the message history from the channel and fails to receive the data. After the maximum number of retries have occurred, the client stops requesting data and outputs an error message. |
+
+### Resident Management Microservice
+
+To test that the login API call work we created the following test plan:
+| Test Scenario | User Behavior | System Response |
+| --- | --- | --- |
+| Empty Input field| User presses login without entering Information | User is prompted with the error message "Please make sure email and password are both filled in" |
+| incorrect login information| User enters login information that is incorrect | User is prompted with the error message "Login Unsuccessful. Please make sure email and password are correct" |  
+| correct user info | User enters their correct login information | User is redirected to the homepage of the website |  
+  
+To test that the Create user API call work we created the following test plan:
+| Test Scenario | Incorrect Behavior | System Response |
+| --- | --- | --- |
+| empty input field | User tries to create a user without any information filled in | User is prompted with the error message "Please ensure all input fields are filled out" |
+| reused username or email | user attempts to input a username or email that already exists and tries to resister user | User is prompted with the error message "Username or email already exist. please try again with a different username or email" |
+| unique username and email | User inputs unique username, email, and password into the system | User is prompted with the message "New user created successfully" |
 
 ### Events Microservice
 
