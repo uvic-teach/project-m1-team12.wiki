@@ -36,4 +36,5 @@ Next, the Events Service invokes the addEvent procedure, in order to insert the 
 
 ![ResidentRegisterActivityDiagram](https://github.com/uvic-teach/project-m1-team12/assets/31667119/aa16277a-a5ef-4f83-b0ca-f9188459d0ed)
 
-To be Continued...
+### Resident Register Textual Description  
+The Resident Register diagram separates the actors into three lanes: The Admin, the system, and the resident. These three lanes help identify each actor's contribution in the resident registration use case. The use case starts with the admin who is required to log in. The system will verify the account information and if it is correct, they will be sent to the home page, otherwise, go back to the login page. From the home page, the admin will choose to create a new resident where the system will then prompt them to enter the new resident's information. At this point, the user will have to get the resident's information from the new resident before returning to the system. Then, after entering the information, the admin will submit the information to the system which will verify if the inputs are correct. If they are invalid, it will return the admin to the start of the create new user page, if it is valid, it will return the admin to the home page.
