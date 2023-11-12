@@ -100,20 +100,22 @@ async function retry(fn: Function, retries = 3, delay = 1000) {
 
 
 ### Resident Management Microservice
-In the implementation of the exception handling availability tactic, if there is an error fetching user info from the database, the exception is handled, and an error message is sent to the client. All exceptions are handled gracefully inside of a try-and-catch block, so if any step of the process produces an error, the correct response is shown, and the microservice remains available. In the example below, we try to create a new user and if any of the info is entered incorrectly, the code will catch the error.
+In the implementation of the exception handling availability tactic, if there is an error fetching user info from the database, the exception is handled, and an error message is sent to the client. All exceptions are handled gracefully inside of a try-and-catch block, so if any step of the process produces an error, the correct response is shown, and the microservice remains available. In the example below, we try to log in a user, and different responses are given for each exception mase. If any of the info is entered incorrectly, the code will catch the error.
 
 ```
-app.post('/user/register', async (req, res) => {
+app.post('/user/login', async (req, res) => {
     try{
-        const user = await User.create({
-            name: req.body.name, 
+        const user =  await User.findOne({
             email: req.body.email, 
             password: req.body.password,
-            usertype: req.body.usertype,
         })
-        res.json({status: 'ok', user: user})
+        if(user){
+            return res.json({status: 'ok', name: user.name, user: user})
+        }else{
+            res.json({status: 'user error', user:false})
+        }
     }catch(err){
-        res.json({status: 'error', error: "this user already exists"})
+        res.json({status: 'error', error: err})
     }
     
 })
