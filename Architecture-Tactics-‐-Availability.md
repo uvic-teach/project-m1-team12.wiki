@@ -100,7 +100,7 @@ async function retry(fn: Function, retries = 3, delay = 1000) {
 
 
 ### Resident Management Microservice
-In the implementation of the exception handling availability tactic, if there is an error fetching user info from the database, the exception is handles, and a error message is sent to the client. All exceptions are handled gracefully inside of a try and catch block, so if any step of the process produces an error, the correct response is shown, and the microservice remains available
+In the implementation of the exception handling availability tactic, if there is an error fetching user info from the database, the exception is handled, and an error message is sent to the client. All exceptions are handled gracefully inside of a try-and-catch block, so if any step of the process produces an error, the correct response is shown, and the microservice remains available. In the example below, we try to create a new user and if any of the info is entered incorrectly, the code will catch the error.
 
 ```
 app.post('/user/register', async (req, res) => {
