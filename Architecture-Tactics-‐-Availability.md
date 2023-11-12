@@ -102,6 +102,23 @@ async function retry(fn: Function, retries = 3, delay = 1000) {
 ### Resident Management Microservice
 In the implementation of the exception handling availability tactic, if there is an error fetching user info from the database, the exception is handles, and a error message is sent to the client. All exceptions are handled gracefully inside of a try and catch block, so if any step of the process produces an error, the correct response is shown, and the microservice remains available
 
+```
+app.post('/user/register', async (req, res) => {
+    try{
+        const user = await User.create({
+            name: req.body.name, 
+            email: req.body.email, 
+            password: req.body.password,
+            usertype: req.body.usertype,
+        })
+        res.json({status: 'ok', user: user})
+    }catch(err){
+        res.json({status: 'error', error: "this user already exists"})
+    }
+    
+})
+```
+
 ### Events Microservice 
 
 The Sanity Checking tactic is employed in our Events Microservice code in three significant ways: 
