@@ -22,3 +22,7 @@ For adding events, the state diagram describes the states the user interacts wit
 
 ## Register Resident
 ![StateMachineResidentManagement](https://github.com/uvic-teach/project-m1-team12/assets/31667119/4025404e-43b5-486a-8c3d-1ecd317f08dd)
+
+### Register Resident Textual Description
+
+For the Register Resident state diagram, the token starts at the login page where the admin can enter their login information to proceed. The system will verify the admin's information and either stay in the login state or go to the homepage state if it's invalid or valid respectively. When the admin clicks the create new user button, the system will go to the create new user state. Once all the information is entered, the admin will submit the information and if the information is invalid, it will stay in the create new user state, whereas if it is valid, it will go back to the homepage state. Then, the admin can choose to logout and close the application.
