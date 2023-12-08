@@ -30,7 +30,7 @@ The contributions made by each of team members for each of the project Milestone
 | Sejal Agarwal | Set up database for Events Microservice, wrote code for adding/querying/updating/deleting events from the database, wrote textual description for Events Microservice Acitivity Diagram, co-wrote Events Microservice Design Pattern and availability tactic documentation|
 | Gavin Deane | Wrote code for "Add Event" form, created Events Microservice Activity and State Diagrams, wrote description for State Diagram, co-wrote Events Microservice Design Pattern and availability tactic documentation|  
   
-## Milestone 3: 
+## Milestone 4: 
 | Name | Contributions | 
 | --- | --- |
 |Jayna Bettesworth |  |
