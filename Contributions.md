@@ -37,5 +37,5 @@ The contributions made by each of team members for each of the project Milestone
 | Sam Addison | |
 | Toby Murray |  |
 | Scott Kenning |  |
-| Sejal Agarwal |  |
+| Sejal Agarwal | Worked on SAD, Pair-programmed ability to view events on EasyLife using Events Microservice, Planned and conducted review of other team's system architecture and reflected on it, added everything to Github wiki |
 | Gavin Deane | |  
