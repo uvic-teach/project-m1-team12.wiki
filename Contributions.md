@@ -33,7 +33,7 @@ The contributions made by each of team members for each of the project Milestone
 ## Milestone 4: 
 | Name | Contributions | 
 | --- | --- |
-|Jayna Bettesworth |  |
+|Jayna Bettesworth | worked on SAD with team members. Programmed ability to log off of system, prepared question set for resident management microservice and conducted a review with another team and reflected results. |
 | Sam Addison | |
 | Toby Murray |  |
 | Scott Kenning |  |
