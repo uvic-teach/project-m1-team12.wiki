@@ -1,5 +1,8 @@
-# EasyLife Architecture Review
+# Software Architecture Document
 
+View our Software Architecture Document [here](https://github.com/uvic-teach/project-m1-team12/wiki/Software-Architecture-Document).
+
+# EasyLife Architecture Review
 
 ## 1. Purpose of Review
 
@@ -123,6 +126,3 @@ All senior developers and new developers as well as any other stakeholders that 
 2. The other team had a different approach to managing data consistency and integrity. They had a singleton queue with mutexes to ensure that multiple reads and writes do not occur at the same time to the same data entity. This resulted in them having a higher consistency and integrity of data as it decreased the probability of race conditions. Currently, in the Events Microservice, events can only be added or removed by the administrator. Currently, the only administrator in charge of adding events are the developers of the events Microservice. However, in the future, when there are multiple administrators creating and removing events, it could be very valuable to include mutexes in the code to avoid race conditions.
 
 3. The key interfaces that the other team uses to interact with other microservices are the User structure, and standardised RESTful interfaces. The user structure contains the user information such as name, birthdate, and more. This structure is copied across all other microservices. Besides that, they use standardised RESTful interfaces to query microservices, just as we do with all of our microservices. Basic HTTP, POST,GET,DELETE, and other requests are used to to maximise compatibility across all microservices, no matter the design or language.
-
-# Software Architecture Document
-View our Software Architecture Document [here](https://github.com/uvic-teach/project-m1-team12/wiki/Software-Architecture-Document).
