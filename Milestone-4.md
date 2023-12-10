@@ -4,7 +4,7 @@ View our Software Architecture Document [here](https://github.com/uvic-teach/pro
 
 # EasyLife Demo
 
-Here is a video outlining all of the features of the EasyLife system we have developed: https://drive.google.com/file/d/1GMXvV-GcPdFtvvTpmraUwn6svUBg_WXD/view?usp=sharing
+View our video outlining all of the features of the EasyLife system we have developed [here](https://drive.google.com/file/d/1GMXvV-GcPdFtvvTpmraUwn6svUBg_WXD/view?usp=sharing)
 
 # EasyLife Architecture Review
 
