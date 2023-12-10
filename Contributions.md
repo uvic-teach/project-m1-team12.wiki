@@ -35,7 +35,7 @@ The contributions made by each of team members for each of the project Milestone
 | --- | --- |
 |Jayna Bettesworth | worked on SAD with team members. Programmed ability to log off of system, prepared question set for resident management microservice and conducted a review with another team and reflected results. |
 | Sam Addison | |
-| Toby Murray |  |
+| Toby Murray | Created and worked on SAD, worked on messaging microservice, created question document, planned and conducted review of the messaging microservice, wrote reflection based on analysis, created video demonstration for milestone 4  |
 | Scott Kenning |  |
 | Sejal Agarwal | Worked on SAD, Pair-programmed ability to view events on EasyLife using Events Microservice, Planned and conducted review of other team's system architecture and reflected on it, added everything to Github wiki |
 | Gavin Deane | Partially programmed the view events use case for the events microservice, created events microservice part of video, conducted review of other team's system architecture |  
